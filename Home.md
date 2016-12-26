@@ -1,6 +1,6 @@
 Welcome to the DP83848-Controller wiki!
 
-This is my second LogiPi project and a little more ambitious.  Building on the I2C interface I designed for the I2CMatrix project,  this project provides a bi-directional interface to the DP83848I Ethernet Board.  I have also added 'clock stretching' to the I2C Interface (which allows I2C slaves to place the I2C master in idle when they are not ready to receive or send data).
+This is my second LogiPi project and a little more ambitious.  Building on the I2C interface I designed for the I2CMatrix project,  this project provides a bi-directional interface to the [DP83848I Ethernet Board](https://github.com/JasonMur/DP83848-Controller/blob/master/dp83848-ep.pdf).  I have also added 'clock stretching' to the I2C Interface (which allows I2C slaves to place the I2C master in idle when they are not ready to receive or send data).
 
 ![](https://github.com/JasonMur/DP83848-Controller/blob/master/dp83848.jpg)
 
