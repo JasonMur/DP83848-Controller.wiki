@@ -12,6 +12,12 @@ I also needed to make a couple of minor mods to the Ethernet Board.  I removed R
 
 ![](https://github.com/JasonMur/DP83848-Controller/blob/master/DP83848mod.png)
 
+Connecting the board is very straightforward, basiclly it plugs directly into PMOD 1 so that the GND and Vcc pins line up with PMOD1 Pins 5 & 11 (GND) and PMOD1 Pins 6 & 12 (Vcc).
+
+![](https://github.com/JasonMur/DP83848-Controller/blob/master/IMG_0013.JPG)
+
+![](https://github.com/JasonMur/DP83848-Controller/blob/master/IMG_0014.JPG)
+
 I did look at the standard PMOD Ethernet controller from [Digilent](https://github.com/JasonMur/DP83848-Controller/blob/master/dp83848.jpg), but it does not provide access to the line Tx and Rx signals via the PMOD (go figure), so although this project would have been OK, future full MAC instantiation would not have been possible.
 
 ![](https://github.com/JasonMur/DP83848-Controller/blob/master/pmodnic.png)
