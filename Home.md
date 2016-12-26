@@ -12,7 +12,7 @@ I also needed to make a couple of minor mods to the Ethernet Board.  I removed R
 
 ![](https://github.com/JasonMur/DP83848-Controller/blob/master/DP83848mod.png)
 
-Connecting the board is very straightforward, basiclly it plugs directly into PMOD 1 so that the GND and Vcc pins line up with PMOD1 Pins 5 & 11 (GND) and PMOD1 Pins 6 & 12 (Vcc).
+Connecting the board is very straightforward, basiclly it plugs directly into PMOD 1 so that the GND and Vcc pins line up with PMOD1 Pins 5 & 11 (GND) and PMOD1 Pins 6 & 12 (Vcc).  You can also see the pull up resistor here.
 
 ![](https://github.com/JasonMur/DP83848-Controller/blob/master/IMG_0013.JPG)
 
