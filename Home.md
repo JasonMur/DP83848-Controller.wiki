@@ -6,6 +6,8 @@ This is my second LogiPi project and a little more ambitious.  Building on the I
 
 The Python program creates a GUI to allow users to setup and monitor registers and provides LEDs for Ethernet link status.
 
+![](https://github.com/JasonMur/DP83848-Controller/blob/master/IMG_0017.JPG)
+
 I also needed to make a couple of minor mods to the Ethernet Board.  I removed R1 which links the on-board 50Mhz Crystal Osc to the Osc input to the chip, so that I can use the LogiPi on-board 50Mhz reference clock.  I also added a 22K pull up resistor to the MDIO input.  Otherwise the interface is good to go.
 
 ![](https://github.com/JasonMur/DP83848-Controller/blob/master/DP83848mod.png)
