@@ -6,6 +6,10 @@ This is my second LogiPi project and a little more ambitious.  Building on the I
 
 The Python program creates a GUI to allow users to setup and monitor registers and provides LEDs for Ethernet link status.
 
+I also needed to make a couple of minor mods to the Ethernet Board.  I removed R1 which links the on-board 50Mhz Crystal Osc to the Osc input to the chip, so that I can use the LogiPi on-board 50Mhz reference clock.  I also added a 22K pull up resistor to the MDIO input.  Otherwise the interface is good to go.
+
+![](https://github.com/JasonMur/DP83848-Controller/blob/master/DP83848mod.png)
+
 I did look at the standard PMOD Ethernet controller from [Digilent](https://github.com/JasonMur/DP83848-Controller/blob/master/dp83848.jpg), but it does not provide access to the line Tx and Rx signals via the PMOD (go figure), so although this project would have been OK, future full MAC instantiation would not have been possible.
 
 ![](https://github.com/JasonMur/DP83848-Controller/blob/master/pmodnic.png)
