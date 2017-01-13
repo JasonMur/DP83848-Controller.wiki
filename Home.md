@@ -18,7 +18,7 @@ The Python program creates a GUI to allow users to setup and monitor registers a
 
 ![](https://github.com/JasonMur/DP83848-Controller/blob/master/IMG_0017.JPG)
 
-I did look at the standard PMOD Ethernet controller from [Digilent](https://github.com/JasonMur/DP83848-Controller/blob/master/dp83848.jpg), but it does not provide access to the line Tx and Rx signals via the PMOD (go figure), so although this project would have been OK, future full MAC implementation would not have been possible.
+I did look at the standard PMOD Ethernet controller from [Digilent](https://github.com/JasonMur/DP83848-Controller/blob/master/dp83848.jpg), but it does not provide access to the line Tx and Rx signals via the PMOD, so although this project would have been OK, future full MAC implementation would not have been possible.
 
 ![](https://github.com/JasonMur/DP83848-Controller/blob/master/pmodnic.png)
 
